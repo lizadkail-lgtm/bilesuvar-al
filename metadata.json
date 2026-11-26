@@ -1,0 +1,8 @@
+{
+  "name": "Remix Aydın AI",
+  "description": "Müasir və peşəkar süni intellekt iş mühiti — canlı veb axtarış, dərin düşüncə, fayl təhlili və kod önizləmə studiyası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
